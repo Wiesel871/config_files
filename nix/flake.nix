@@ -21,7 +21,7 @@
       nixpkgs,
       nvf,
       home-manager,
-    nixos-wsl,
+      nixos-wsl,
       ...
     }@inputs:
     let
@@ -58,7 +58,10 @@
           modules = [ ./default/configuration.nix ];
         };
 
-        wsl = mkWsl { configModule = ./wsl; extraModules = [  nixos-wsl.nixosModules.default ]; };
+        wsl = mkWsl {
+          configModule = ./wsl;
+          extraModules = [ nixos-wsl.nixosModules.default ];
+        };
       };
     };
 }

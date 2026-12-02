@@ -27,7 +27,6 @@
       dmenu
       gmrun
       udiskie
-      flameshot
       picom
     ];
   };

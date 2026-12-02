@@ -1,16 +1,5 @@
 {pkgs, ...}: {
   programs = {
-    #pay-respects.enable = true;
-    #ccache.enable = true;
-
-    traceroute.enable = true;
-
-    wireshark = {
-      enable = true;
-      dumpcap.enable = true;
-      usbmon.enable = true;
-    };
-
     thunar.enable = true;
 
     gamemode = {

@@ -26,12 +26,11 @@
     };
   };
 
-  java.enable = true;
+  typescript.enable = true;
 
-  haskell = {
+  csharp = {
     enable = true;
-    lsp.enable = true;
-    treesitter.enable = true;
-    dap.enable = false;
+    #extensions.roslyn-nvim.enable = true;
+    lsp.servers = [ "omnisharp" ];
   };
 }

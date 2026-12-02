@@ -71,6 +71,8 @@ myKeyBindings =
     [ ("<XF86AudioRaiseVolume>", spawn "wpctl set-volume @DEFAULT_AUDIO_SINK@ 1.5%+")
     , ("<XF86AudioLowerVolume>", spawn "wpctl set-volume @DEFAULT_AUDIO_SINK@ 1.5%-")
     , ("<XF86AudioMute>", spawn "wpctl set-mute @DEFAULT_SINK@ toggle")
+    , ("<XF86MonBrightnessUp>", spawn "brightnessctl s +5%")
+    , ("<XF86MonBrightnessDown>", spawn "brightnessctl s 5%-")
     ]
 
 myKeys conf@(XConfig{XMonad.modMask = modm}) =

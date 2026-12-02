@@ -31,10 +31,7 @@
       "networkmanager"
       "wheel"
       "input"
-    ];
-    packages = with pkgs; [
-      flatpak
-      #gnome-software
+      "dialout"
     ];
   };
 }

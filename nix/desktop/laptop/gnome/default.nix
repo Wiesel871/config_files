@@ -9,11 +9,11 @@
   ];
   services = {
     displayManager.gdm.enable = true;
-    displayManager.gdm.wayland = false;
     desktopManager.gnome.enable = true;
   };
   environment = {
     systemPackages = with pkgs; [
+            /*
       rose-pine-gtk-theme
       sassc
       gtk-engine-murrine
@@ -24,11 +24,14 @@
       gnomeExtensions.user-themes
 
       gnome-themes-extra
+            */
     ];
   };
   programs = {
+        /*
     dconf = {
       enable = true;
     };
+        */
   };
 }
